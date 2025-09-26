@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                  // Buena compatibilidad con Node.js moderno
+    "module": "CommonJS",                // Node usa CommonJS por defecto
+    "rootDir": "./src",                  // Carpeta donde está tu código fuente
+    "outDir": "./dist",                  // Carpeta donde irá el JS compilado
+    "esModuleInterop": true,             // Permite importar módulos tipo ES como express
+    "strict": true,                      // Activa reglas estrictas
+    "skipLibCheck": true,                // Evita errores en definiciones de tipos externas
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
